@@ -1,9 +1,0 @@
-/node_modules/
-/dist/
-/.astro/
-/.netlify/
-/.env
-/.env.*
-/docs/menu-owner-review.csv
-/playwright-report/
-/test-results/
