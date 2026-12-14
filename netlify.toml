@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build:production"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24.24.0"
+  ASTRO_TELEMETRY_DISABLED = "1"
+
+[context.deploy-preview]
+  ignore = "exit 0"
+
+[context.branch-deploy]
+  ignore = "exit 0"

@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "el": "Δημητριακά που περιέχουν γλουτένη",
+      "en": "Cereals containing gluten"
+    },
+    "legend": {
+      "el": "Δημητριακά που περιέχουν γλουτένη, δηλαδή: σίτος (όπως η όλυρα και ο σίτος khorasan), σίκαλη, κριθάρι, βρώμη ή υβριδικές ποικιλίες τους, και προϊόντα με βάση τα δημητριακά αυτά",
+      "en": "Cereals containing gluten, namely: wheat, rye, barley, oats, spelt, kamut or their hybridised strains, and products thereof"
+    }
+  },
+  {
+    "id": 2,
+    "name": {
+      "el": "Καρκινοειδή",
+      "en": "Crustaceans"
+    },
+    "legend": {
+      "el": "Καρκινοειδή και προϊόντα με βάση τα καρκινοειδή",
+      "en": "Crustaceans and products thereof"
+    }
+  },
+  {
+    "id": 3,
+    "name": {
+      "el": "Αυγά",
+      "en": "Eggs"
+    },
+    "legend": {
+      "el": "Αυγά και προϊόντα με βάση τα αυγά",
+      "en": "Eggs and products thereof"
+    }
+  },
+  {
+    "id": 4,
+    "name": {
+      "el": "Ψάρια",
+      "en": "Fish"
+    },
+    "legend": {
+      "el": "Ψάρια και προϊόντα με βάση τα ψάρια",
+      "en": "Fish and products thereof"
+    }
+  },
+  {
+    "id": 5,
+    "name": {
+      "el": "Αραχίδες (αράπικα φιστίκια)",
+      "en": "Peanuts"
+    },
+    "legend": {
+      "el": "Αραχίδες (αράπικα φιστίκια) και προϊόντα τους",
+      "en": "Peanuts and products thereof"
+    }
+  },
+  {
+    "id": 6,
+    "name": {
+      "el": "Σόγια",
+      "en": "Soybeans"
+    },
+    "legend": {
+      "el": "Σόγια και προϊόντα της",
+      "en": "Soybeans and products thereof"
+    }
+  },
+  {
+    "id": 7,
+    "name": {
+      "el": "Γάλα (συμπεριλαμβανομένης της λακτόζης)",
+      "en": "Milk (including lactose)"
+    },
+    "legend": {
+      "el": "Γάλα και γαλακτοκομικά συμπεριλαμβανομένης της λακτόζης",
+      "en": "Milk and products thereof (including lactose)"
+    }
+  },
+  {
+    "id": 8,
+    "name": {
+      "el": "Καρποί με κέλυφος",
+      "en": "Tree nuts"
+    },
+    "legend": {
+      "el": "Ξηροί καρποί με κέλυφος (όπως αμύγδαλα, καρύδια, πέκαν, φιστίκια, κ.α.) και προϊόντα τους",
+      "en": "Nuts (almonds, hazelnuts, walnuts, cashews, pecan nuts, pistachio nuts etc) and products thereof"
+    }
+  },
+  {
+    "id": 9,
+    "name": {
+      "el": "Σέλινο",
+      "en": "Celery"
+    },
+    "legend": {
+      "el": "Σέλινο και προϊόντα προερχόμενα από σέλινο",
+      "en": "Celery and products thereof"
+    }
+  },
+  {
+    "id": 10,
+    "name": {
+      "el": "Μουστάρδα",
+      "en": "Mustard"
+    },
+    "legend": {
+      "el": "Μουστάρδα και προϊόντα προερχόμενα από αυτή (σινάπι)",
+      "en": "Mustard and products thereof"
+    }
+  },
+  {
+    "id": 11,
+    "name": {
+      "el": "Σουσάμι",
+      "en": "Sesame"
+    },
+    "legend": {
+      "el": "Σουσάμι και προϊόντα προερχόμενα από σουσάμι",
+      "en": "Sesame seeds and products thereof"
+    }
+  },
+  {
+    "id": 12,
+    "name": {
+      "el": "Διοξείδιο του θείου και θειώδη",
+      "en": "Sulphur dioxide and sulphites"
+    },
+    "legend": {
+      "el": "Διοξείδιο του θείου και θειώδεις ενώσεις",
+      "en": "Sulphur dioxide and sulphites"
+    }
+  },
+  {
+    "id": 13,
+    "name": {
+      "el": "Λούπινο",
+      "en": "Lupin"
+    },
+    "legend": {
+      "el": "Λούπινο (οσπριοειδές φυτό) και προϊόντα του",
+      "en": "Lupin and products thereof"
+    }
+  },
+  {
+    "id": 14,
+    "name": {
+      "el": "Μαλάκια",
+      "en": "Molluscs"
+    },
+    "legend": {
+      "el": "Μαλάκια (χταπόδι, καλαμάρι, κ.α.) και προϊόντα τους",
+      "en": "Molluscs and products thereof"
+    }
+  }
+]

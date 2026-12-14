@@ -1,0 +1,22 @@
+---
+import { interfaceText } from "../i18n/text.ts";
+import { restaurant } from "../lib/content.ts";
+import { menuMarkNames, type Locale } from "../lib/schema.ts";
+import MenuMark from "./MenuMark.astro";
+
+const { locale } = Astro.props as { locale: Locale };
+const text = interfaceText[locale];
+const approved = restaurant.release.legalApproval && Object.entries(restaurant.notices)
+  .filter(([key, notice]) => key !== "crossContact" && notice)
+  .map(([key, notice]) => ({ key, notice: notice![locale] }));
+---
+<section id="menu-info" class="menu-info" aria-labelledby="menu-info-title">
+  <h2 id="menu-info-title">{text.legal}</h2>
+  <h3>{text.symbolsHeading}</h3>
+  <ul class="symbol-legend" role="list">
+    {menuMarkNames.map((mark) => <li><MenuMark {mark} {locale}/></li>)}
+  </ul>
+  {!!approved?.length && <div class="legal">
+    {approved.map(({ key, notice }) => <p class:list={[{ "receipt-notice": key === "receipt" }]}>{notice}</p>)}
+  </div>}
+</section>

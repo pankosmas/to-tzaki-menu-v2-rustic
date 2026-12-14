@@ -1,0 +1,24 @@
+---
+import { allergens, restaurant } from "../lib/content.ts";
+import { interfaceText } from "../i18n/text.ts";
+import type { Locale } from "../lib/schema.ts";
+const { locale, draft } = Astro.props as { locale: Locale; draft: boolean };
+const text = interfaceText[locale];
+const approvedNotice = restaurant.release.legalApproval && restaurant.notices.crossContact?.[locale];
+const annex = `https://eur-lex.europa.eu/legal-content/${locale.toUpperCase()}/TXT/PDF/?uri=CELEX%3A32011R1169#page=26`;
+---
+<section id="allergens" class="allergen-guide" aria-labelledby="allergen-title">
+  <div>
+    <h2 id="allergen-title">{draft && !approvedNotice ? text.draftAllergenHeading : text.allergyTitle}</h2>
+    {draft && <p class="allergen-status">{text.draftAllergenStatus}</p>}
+    <p>{text.packagedAllergens}</p>
+    <details>
+      <summary>{text.legend}</summary>
+      <ol>{allergens.map(({ legend }) => <li>{legend[locale]}</li>)}</ol>
+      <p class="annex-link"><a href={annex}>{text.allergenAnnex}</a></p>
+    </details>
+    {approvedNotice
+      ? <div class="allergen-notice"><p>{approvedNotice}</p><p>{text.staff}</p></div>
+      : <p>{text.staff}</p>}
+  </div>
+</section>

@@ -1,0 +1,85 @@
+{
+  "name": {
+    "el": "Το Τζάκι",
+    "en": "To Tzaki"
+  },
+  "location": {
+    "el": "Άγιος Γερμανός, Πρέσπες",
+    "en": "Agios Germanos, Prespes"
+  },
+  "region": {
+    "el": "Φλώρινα",
+    "en": "Florina"
+  },
+  "address": null,
+  "contact": {
+    "phone": null,
+    "directions": null,
+    "facebook": null,
+    "hours": null
+  },
+  "notices": {
+    "crossContact": null,
+    "prices": null,
+    "receipt": null,
+    "complaints": null,
+    "oils": null,
+    "origin": null,
+    "operator": null,
+    "alcohol": null,
+    "privacy": null
+  },
+  "printedNotices": {
+    "preparation": [
+      {
+        "el": "Σε όλες τις σαλάτες και στο μαγείρεμα χρησιμοποιείται ελαιόλαδο.",
+        "en": "Olive oil is used in all salads and for cooking."
+      },
+      {
+        "el": "Για το τηγάνισμα χρησιμοποιούνται καλαμποκέλαιο και μείγμα ελαίων.",
+        "en": "Corn oil and an oil blend are used for frying."
+      },
+      {
+        "el": "Όλα τα κρέατα είναι τοπικά.",
+        "en": "All meat is sourced locally."
+      },
+      {
+        "el": "Τα φασόλια είναι δικής μας παραγωγής.",
+        "en": "We grow our own beans."
+      },
+      {
+        "el": "Στα πιάτα μας θα βρείτε φέτα Π.Ο.Π.",
+        "en": "Our dishes feature PDO feta."
+      }
+    ],
+    "prices": {
+      "el": "Στις αναγραφόμενες τιμές περιλαμβάνονται οι νόμιμοι φόροι.",
+      "en": "All listed prices include applicable taxes."
+    },
+    "receipt": {
+      "el": "Ο καταναλωτής δεν έχει υποχρέωση να πληρώσει εάν δεν λάβει το νόμιμο παραστατικό στοιχείο (απόδειξη ή τιμολόγιο).",
+      "en": "The consumer is not obliged to pay without receiving a valid receipt or invoice."
+    },
+    "complaints": {
+      "el": "Το κατάστημα διαθέτει φύλλα διαμαρτυρίας για τους πελάτες σε ειδική θέση δίπλα στην έξοδο.",
+      "en": "Customer complaint forms are available in a designated area next to the exit."
+    },
+    "alcohol": {
+      "el": "Απαγορεύεται σε ανηλίκους η κατανάλωση αλκοολούχων ποτών.",
+      "en": "Minors are prohibited from consuming alcoholic drinks."
+    },
+    "management": {
+      "el": "Παρακαλώ απευθυνθείτε στη διεύθυνση για οποιαδήποτε διευκρίνιση.",
+      "en": "Please speak to the management if you need any clarification."
+    }
+  },
+  "release": {
+    "approval": null,
+    "brandingApproval": null,
+    "legalApproval": null,
+    "contactApproval": null,
+    "canonicalOrigin": null,
+    "domainApproval": null,
+    "engravingApproval": null
+  }
+}
